@@ -1,0 +1,67 @@
+# Archivos y carpetas a ignorar en Git
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv/
+
+# Directorios de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribuciones
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Flet
+.flet/
+
+# Ejecutables
+*.exe
+*.app
+*.dmg
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# Configuración local (no compartir)
+.env
+.env.local
+config.local.json
+
+# Builds de flet pack
+build/
+dist/
+output/

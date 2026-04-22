@@ -1,0 +1,18 @@
+PyInstaller\loader\pyimod02_importers.py:385: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+2025-11-13 14:54:20,649 [INFO] app: Lanzando aplicación Flet
+2025-11-13 14:54:20,699 [INFO] flet_runtime: Assets path configured: C:\Users\Rubén Mora\AppData\Local\Temp\_MEI73362\assets
+2025-11-13 14:54:20,700 [INFO] flet_runtime: Starting up TCP server on localhost:64852
+2025-11-13 14:54:20,707 [INFO] flet_runtime: Flet app has started...
+2025-11-13 14:54:20,708 [INFO] flet_runtime: App URL: tcp://localhost:64852
+2025-11-13 14:54:20,708 [INFO] flet_runtime: Starting Flet View app...
+2025-11-13 14:54:20,709 [INFO] flet_runtime: Flet View found in: C:\Users\RUBNMO~1\AppData\Local\Temp\_MEI73362\flet\bin\flet\flet.exe
+2025-11-13 14:54:21,604 [INFO] flet_runtime: App session started
+2025-11-13 14:54:21,604 [INFO] app: Iniciando InterfazPrincipal
+Exception ignored in: <function StreamWriter.__del__ at 0x000001CED6BCBA60>
+Traceback (most recent call last):
+  File "asyncio\streams.py", line 397, in __del__
+  File "asyncio\streams.py", line 343, in close
+  File "asyncio\proactor_events.py", line 109, in close
+  File "asyncio\base_events.py", line 772, in call_soon
+  File "asyncio\base_events.py", line 519, in _check_closed
+RuntimeError: Event loop is closed
